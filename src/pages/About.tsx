@@ -45,7 +45,7 @@ export default function Home() {
           <h2 className="text-4xl font-semibold mb-3 bg-gradient-to-r from-blue-400 to-cyan-300 text-transparent bg-clip-text">
             Jarel Joy Hizkia Kandou
           </h2>
-          <p className="text-gray-300 mb-2">Mahasiswa Informatika — Semester 5</p>
+          <p className="text-gray-300 mb-2">105022310146 — Jurusan Informatika</p>
           <p className="text-gray-400 mb-5 leading-relaxed">
             Saya antusias dalam dunia teknologi dan pengembangan perangkat lunak. 
             Suka belajar hal baru dan menciptakan solusi digital yang menarik dan berguna.
